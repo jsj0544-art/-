@@ -2,8 +2,8 @@
 
 2025년도·2026년도 **소방공무원 경력경쟁채용(구급)** 필기시험 실제 기출문제를 실제 CBT 화면처럼 풀어 볼 수 있는 정적 웹사이트입니다.
 
-- 배포 주소: https://jsj0544-art.github.io/firefighter-emt-cbt/
-- 구성: `index.html` 단일 파일 (외부 의존성 없음, GitHub Pages 정적 호스팅)
+- 배포 주소: https://jsj0544-art.github.io/-/ (GitHub 저장소: https://github.com/jsj0544-art/- — 저장소 이름을 `firefighter-emt-cbt`로 바꾸면 주소도 `https://jsj0544-art.github.io/firefighter-emt-cbt/`가 됩니다)
+- 구성: `index.html` 단일 파일 (외부 의존성 없음, GitHub Pages 정적 호스팅 · `main` / `gh-pages` 브랜치 동일 내용)
 
 ## 수록 시험지
 
